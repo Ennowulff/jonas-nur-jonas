@@ -41,7 +41,7 @@ Diese Inhaltsangabe fasst die Katalogbeschreibung des Deutschen Rundfunkarchivs 
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' Computer.
+- [Sam](../personen/index.md#sam): Jonas' Computer.
 - [Oleander Quarz](../personen/index.md#oleander-quarz): 109-jähriger Milliardär und Leiter von Orbis International.
 - [Judith](../personen/index.md#judith): wiederkehrende Figur, in dieser Folge ebenfalls besetzt.
 - Orbis International (Unternehmen): Unternehmen für Raumstationen und Satelliten.
