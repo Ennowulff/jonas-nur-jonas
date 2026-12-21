@@ -48,10 +48,12 @@ Diese Inhaltsangabe fasst die Katalogbeschreibung des Deutschen Rundfunkarchivs 
 - [Frau Marcus Pallenberg](../personen/index.md#frau-marcus-pallenberg): Auftraggeberin, die ihre Tochter aus dem Reservat zurückholen lassen möchte.
 - [Theo Maske](../personen/index.md#theo-maske): Produzent gewalthaltiger Holovisionen.
 - [Zombie](../personen/index.md#zombie): Betreiber eines illegalen Holostudios im Reservat.
-- [Cora](../personen/index.md#cora): Tochter von Frau Marcus Pallenberg.
 - [Babylon](../orte/index.md#babylon): Stadt, in deren Südosten das Reservat liegt, laut DRA-Katalogbeschreibung.
 - [Reservat](../orte/index.md#reservat): Abgeriegeltes Stadtviertel im Südosten von Babylon.
 - [Mepo](../technik/index.md#mepo): Medienpolizei.
+- [Holostudio](../technik/index.md#holostudio): Zombies illegales Studio.
+- [Elektronische Schutzglocke](../technik/index.md#elektronische-schutzglocke): technische Abschirmung über dem Reservat.
+- [Miniaturbombe aus Plastkonzentrat](../technik/index.md#plastik-sprengsatz): Jonas wird damit als Implantat präpariert.
 - [Holovisionen](../technik/index.md#holovisionen): audiovisuelle Unterhaltungsproduktionen innerhalb der Serienwelt.
 
 Die Figuren- und Begriffsregister werden schrittweise um eigenständige Artikel und Folgenverknüpfungen ergänzt.
