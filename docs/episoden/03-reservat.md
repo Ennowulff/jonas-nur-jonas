@@ -43,15 +43,15 @@ Diese Inhaltsangabe fasst die Katalogbeschreibung des Deutschen Rundfunkarchivs 
 
 ## Figuren und Begriffe
 
-- [Jonas](../personen/index.md): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md): Jonas' Super-Computer.
-- Frau Marcus Pallenberg: Auftraggeberin, die ihre Tochter aus dem Reservat zurückholen lassen möchte.
-- Theo Maske: Produzent gewalthaltiger Holovisionen.
-- Zombie: Betreiber eines illegalen Holostudios im Reservat.
-- Cora: Tochter von Frau Marcus Pallenberg.
-- Reservat: Abgeriegeltes Stadtviertel im Südosten von Babylon.
-- Mepo: Medienpolizei.
-- Holovisionen: audiovisuelle Unterhaltungsproduktionen innerhalb der Serienwelt.
+- [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
+- [Sam](../personen/index.md#jonas): Jonas' Super-Computer.
+- [Frau Marcus Pallenberg](../personen/index.md#frau-marcus-pallenberg): Auftraggeberin, die ihre Tochter aus dem Reservat zurückholen lassen möchte.
+- [Theo Maske](../personen/index.md#theo-maske): Produzent gewalthaltiger Holovisionen.
+- [Zombie](../personen/index.md#zombie): Betreiber eines illegalen Holostudios im Reservat.
+- [Cora](../personen/index.md#cora): Tochter von Frau Marcus Pallenberg.
+- [Reservat](../orte/index.md#reservat): Abgeriegeltes Stadtviertel im Südosten von Babylon.
+- [Mepo](../technik/index.md#mepo): Medienpolizei.
+- [Holovisionen](../technik/index.md#holovisionen): audiovisuelle Unterhaltungsproduktionen innerhalb der Serienwelt.
 
 Die Figuren- und Begriffsregister werden schrittweise um eigenständige Artikel und Folgenverknüpfungen ergänzt.
 
