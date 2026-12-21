@@ -45,7 +45,7 @@ Die verfügbare DRA-Katalogbeschreibung skizziert den Ausgangspunkt des Falls, l
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' Super-Computer.
+- [Sam](../personen/index.md#sam): Jonas' Super-Computer.
 - [Präsident Tabasco](../personen/index.md#praesident-tabasco): Figur im Umfeld des Falls.
 - [Julian van Brendel](../personen/index.md#julian-van-brendel): Figur im Umfeld des Falls.
 - [Archimedes Guttapercha](../personen/index.md#archimedes-guttapercha): Figur im Umfeld des Falls.
