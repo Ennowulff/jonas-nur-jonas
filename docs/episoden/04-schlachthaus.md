@@ -44,16 +44,16 @@ Die verfügbare DRA-Katalogbeschreibung skizziert den Ausgangspunkt des Falls, l
 
 ## Figuren und Begriffe
 
-- [Jonas](../personen/index.md): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md): Jonas' Super-Computer.
-- Präsident Tabasco: Figur im Umfeld des Falls.
-- Julian van Brendel: Figur im Umfeld des Falls.
-- Archimedes Guttapercha: Figur im Umfeld des Falls.
-- Mr. Crap: Assistent von Archimedes Guttapercha.
-- Judith: wiederkehrende Figur, in dieser Folge ebenfalls besetzt.
-- Oberstleutnant Elena Posada: Militärische Funktionsträgerin.
+- [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
+- [Sam](../personen/index.md#jonas): Jonas' Super-Computer.
+- [Präsident Tabasco](../personen/index.md#praesident-tabasco): Figur im Umfeld des Falls.
+- [Julian van Brendel](../personen/index.md#julian-van-brendel): Figur im Umfeld des Falls.
+- [Archimedes Guttapercha](../personen/index.md#archimedes-guttapercha): Figur im Umfeld des Falls.
+- [Mr. Crap](../personen/index.md#mr-crap): Assistent von Archimedes Guttapercha.
+- [Judith](../personen/index.md#judith): wiederkehrende Figur, in dieser Folge ebenfalls besetzt.
+- [Oberstleutnant Elena Posada](../personen/index.md#elena-posada): Militärische Funktionsträgerin.
 - Schwarzer Organmarkt: Illegaler Handel mit menschlichen Organen.
-- Transplantierbare Bauchspeicheldrüse: Gegenstand des Auftrags, mit dem Jonas konfrontiert wird.
+- [Transplantierbare Bauchspeicheldrüse](../technik/index.md#organtransplantation): Gegenstand des Auftrags, mit dem Jonas konfrontiert wird.
 
 Die Figuren- und Begriffsregister werden schrittweise um eigenständige Artikel und Folgenverknüpfungen ergänzt. Wo der Katalog keine genauere Funktion einer Figur nennt, wird keine zusätzliche Rolle behauptet.
 
