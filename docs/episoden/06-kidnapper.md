@@ -44,16 +44,16 @@ Das ist der Umfang der hier belegten Inhaltsangabe. Weitere Handlungsschritte, M
 
 ## Figuren und Begriffe
 
-- [Jonas](../personen/index.md): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md): Jonas' Supercomputer.
-- Judith: in dieser Folge ebenfalls besetzte Figur.
-- Demeter: Ökologin, der Jonas begegnet.
-- Frau Prof. Caligari: in der DRA-Besetzung aufgeführte Rolle.
-- Piet Pietersen: in der DRA-Besetzung aufgeführte Rolle.
+- [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
+- [Sam](../personen/index.md#jonas): Jonas' Supercomputer.
+- [Judith](../personen/index.md#judith): in dieser Folge ebenfalls besetzte Figur.
+- [Demeter](../personen/index.md#demeter): Ökologin, der Jonas begegnet.
+- [Frau Prof. Caligari](../personen/index.md#professor-caligari): in der DRA-Besetzung aufgeführte Rolle.
+- [Piet Pietersen](../personen/index.md#piet-pietersen): in der DRA-Besetzung aufgeführte Rolle.
 - Wirt vom „Satten Sägefisch“: Rollenbezeichnung laut DRA.
-- Frau Dr. Simon: in der DRA-Besetzung aufgeführte Rolle.
-- King-Kong: Rollenbezeichnung laut DRA.
-- Populationspolizei: von der DRA-Katalogbeschreibung als Zusammenhang der Geschichte erwähnt.
+- [Frau Dr. Simon](../personen/index.md#frau-dr-simon): in der DRA-Besetzung aufgeführte Rolle.
+- [King-Kong](../personen/index.md#king-kong): Rollenbezeichnung laut DRA.
+- [Populationspolizei](../technik/index.md#populationspolizei): von der DRA-Katalogbeschreibung als Zusammenhang der Geschichte erwähnt.
 
 Die Registereinträge werden schrittweise ausgebaut. Wo die Quelle keine nähere Funktion nennt, wird keine zusätzliche Charakterisierung vorgenommen.
 
