@@ -45,7 +45,7 @@ Das ist der Umfang der hier belegten Inhaltsangabe. Weitere Handlungsschritte, M
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' Supercomputer.
+- [Sam](../personen/index.md#sam): Jonas' Supercomputer.
 - [Judith](../personen/index.md#judith): in dieser Folge ebenfalls besetzte Figur.
 - [Demeter](../personen/index.md#demeter): Ökologin, der Jonas begegnet.
 - [Frau Prof. Caligari](../personen/index.md#professor-caligari): in der DRA-Besetzung aufgeführte Rolle.
