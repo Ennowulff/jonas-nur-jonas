@@ -44,7 +44,7 @@ Die DRA-Katalogbeschreibung liefert diesen Ausgangspunkt, aber keine ausführlic
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' Supercomputer.
+- [Sam](../personen/index.md#sam): Jonas' Supercomputer.
 - [Judith](../personen/index.md#judith): wiederkehrende Figur, in dieser Folge ebenfalls besetzt.
 - [Randy Orgas](../personen/index.md#randy-orgas): Rockmusiker, dessen Tod den Fall auslöst.
 - [Lexis Scarlet](../personen/index.md#lexis-scarlet): Managerin von Randy Orgas.
