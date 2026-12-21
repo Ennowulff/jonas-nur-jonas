@@ -47,7 +47,7 @@ Eine ausführlichere Inhaltsangabe wird hier nicht ergänzt, solange sie nicht a
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' Computer.
+- [Sam](../personen/index.md#sam): Jonas' Computer.
 - [Judith](../personen/index.md#judith): in dieser Folge ebenfalls besetzte Figur.
 - [Stadtrat Hartog](../personen/index.md#stadtrat-hartog): Rolle laut DRA-Besetzung.
 - [Kripo-Inspektor Brock](../personen/index.md#brock): Rolle laut DRA-Besetzung.
