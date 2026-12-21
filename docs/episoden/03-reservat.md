@@ -49,6 +49,7 @@ Diese Inhaltsangabe fasst die Katalogbeschreibung des Deutschen Rundfunkarchivs 
 - [Theo Maske](../personen/index.md#theo-maske): Produzent gewalthaltiger Holovisionen.
 - [Zombie](../personen/index.md#zombie): Betreiber eines illegalen Holostudios im Reservat.
 - [Cora](../personen/index.md#cora): Tochter von Frau Marcus Pallenberg.
+- [Babylon](../orte/index.md#babylon): Stadt, in deren Südosten das Reservat liegt, laut DRA-Katalogbeschreibung.
 - [Reservat](../orte/index.md#reservat): Abgeriegeltes Stadtviertel im Südosten von Babylon.
 - [Mepo](../technik/index.md#mepo): Medienpolizei.
 - [Holovisionen](../technik/index.md#holovisionen): audiovisuelle Unterhaltungsproduktionen innerhalb der Serienwelt.
