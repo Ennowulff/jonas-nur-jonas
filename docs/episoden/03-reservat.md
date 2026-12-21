@@ -44,7 +44,7 @@ Diese Inhaltsangabe fasst die Katalogbeschreibung des Deutschen Rundfunkarchivs 
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' Super-Computer.
+- [Sam](../personen/index.md#sam): Jonas' Super-Computer.
 - [Frau Marcus Pallenberg](../personen/index.md#frau-marcus-pallenberg): Auftraggeberin, die ihre Tochter aus dem Reservat zurückholen lassen möchte.
 - [Theo Maske](../personen/index.md#theo-maske): Produzent gewalthaltiger Holovisionen.
 - [Zombie](../personen/index.md#zombie): Betreiber eines illegalen Holostudios im Reservat.
