@@ -8,6 +8,8 @@ Dieses Register enthält die bislang anhand der DRA-Katalogeinträge der Folgen 
 
 Privatdetektiv und Hauptfigur der Hörspielserie. In den DRA-Einträgen der Folgen 1 bis 7 als Detektiv beziehungsweise letzter Detektiv geführt.
 
+Technikbezug: [Sam im Technikregister](../technik/index.md#sam).
+
 Auftritte: [Testmarkt](../episoden/01-testmarkt.md), [Safari](../episoden/02-safari.md), [Reservat](../episoden/03-reservat.md), [Schlachthaus](../episoden/04-schlachthaus.md), [Requiem](../episoden/05-requiem.md), [Kidnapper](../episoden/06-kidnapper.md), [Schmiergeld](../episoden/07-schmiergeld.md).
 
 ### <a id="sam"></a>Sam
@@ -37,7 +39,6 @@ Auftritte laut Besetzung: [Testmarkt](../episoden/01-testmarkt.md), [Safari](../
 | <a id="power"></a>Power | Rollenname laut DRA-Besetzung. | [Reservat](../episoden/03-reservat.md) |
 | <a id="sultan-suleiman"></a>Sultan Suleiman | Rollenname laut DRA-Besetzung. | [Reservat](../episoden/03-reservat.md) |
 | <a id="zombie"></a>Zombie | Betreiber eines illegalen Holostudios laut DRA-Katalogbeschreibung. | [Reservat](../episoden/03-reservat.md) |
-| <a id="cora"></a>Cora | Tochter von Frau Marcus Pallenberg laut DRA-Katalogbeschreibung. | [Reservat](../episoden/03-reservat.md) |
 | <a id="praesident-tabasco"></a>Präsident Tabasco | Rollenname laut DRA-Besetzung. | [Schlachthaus](../episoden/04-schlachthaus.md) |
 | <a id="julian-van-brendel"></a>Julian van Brendel | Rollenname laut DRA-Besetzung. | [Schlachthaus](../episoden/04-schlachthaus.md) |
 | <a id="archimedes-guttapercha"></a>Archimedes Guttapercha | Rollenname laut DRA-Besetzung. | [Schlachthaus](../episoden/04-schlachthaus.md) |
@@ -48,6 +49,7 @@ Auftritte laut Besetzung: [Testmarkt](../episoden/01-testmarkt.md), [Safari](../
 | <a id="dr-zirose"></a>Dr. Zirose | Bestattungsunternehmer laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
 | <a id="tutti-paletti"></a>Tutti Paletti | Pop-Styler laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
 | <a id="fredo"></a>Fredo | Rollenname laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
+| <a id="donald-daisy"></a>Donald-Daisy | Rollenname laut DRA-Besetzung; Funktion im Katalog nicht näher erläutert. | [Requiem](../episoden/05-requiem.md) |
 | <a id="donald-daisy"></a>Donald-Daisy | Rollenname laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
 | <a id="demeter"></a>Demeter | Ökologin, der Jonas begegnet. | [Kidnapper](../episoden/06-kidnapper.md) |
 | <a id="piet-pietersen"></a>Piet Pietersen | Rollenname laut DRA-Besetzung. | [Kidnapper](../episoden/06-kidnapper.md) |
