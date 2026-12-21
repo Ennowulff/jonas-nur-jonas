@@ -22,12 +22,6 @@ Rollenbezeichnung in der Besetzung von „Requiem“. Der Name legt eine robotis
 
 Folge: [Requiem](../episoden/05-requiem.md).
 
-### <a id="donald-daisy"></a>Donald-Daisy
-
-Rollenbezeichnung in der Besetzung von „Requiem“. Die DRA-Katalogseite gibt keine technische Erklärung des Namens oder der Funktion.
-
-Folge: [Requiem](../episoden/05-requiem.md).
-
 ## Medien und Überwachung
 
 ### <a id="holovisionen"></a>Holovisionen
