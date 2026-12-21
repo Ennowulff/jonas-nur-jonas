@@ -46,17 +46,17 @@ Eine ausführlichere Inhaltsangabe wird hier nicht ergänzt, solange sie nicht a
 
 ## Figuren und Begriffe
 
-- [Jonas](../personen/index.md): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md): Jonas' Computer.
-- Judith: in dieser Folge ebenfalls besetzte Figur.
-- Stadtrat Hartog: Rolle laut DRA-Besetzung.
-- Kripo-Inspektor Brock: Rolle laut DRA-Besetzung.
-- Luna (Vanessa Marten): Rollenangabe laut DRA.
-- Nike (Nora Karatschi): Rollenangabe laut DRA.
-- Joker (Tolliver): Rollenangabe laut DRA.
-- Vizepräsident Cordes: Rolle laut DRA.
-- Bigboss: als Frauenstimme bezeichnete Rolle.
-- Carla Hinkelstein: Rolle laut DRA.
+- [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
+- [Sam](../personen/index.md#jonas): Jonas' Computer.
+- [Judith](../personen/index.md#judith): in dieser Folge ebenfalls besetzte Figur.
+- [Stadtrat Hartog](../personen/index.md#stadtrat-hartog): Rolle laut DRA-Besetzung.
+- [Kripo-Inspektor Brock](../personen/index.md#brock): Rolle laut DRA-Besetzung.
+- [Luna (Vanessa Marten)](../personen/index.md#luna): Rollenangabe laut DRA.
+- [Nike (Nora Karatschi)](../personen/index.md#nike): Rollenangabe laut DRA.
+- [Joker (Tolliver)](../personen/index.md#joker): Rollenangabe laut DRA.
+- [Vizepräsident Cordes](../personen/index.md#cordes): Rolle laut DRA.
+- [Bigboss](../personen/index.md#bigboss): als Frauenstimme bezeichnete Rolle.
+- [Carla Hinkelstein](../personen/index.md#carla-hinkelstein): Rolle laut DRA.
 - Thugs: von der DRA-Katalogbeschreibung als indische Mördersekte bezeichnet.
 
 ## Quellenstatus
