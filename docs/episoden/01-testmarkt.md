@@ -45,7 +45,7 @@ Die Inhaltsangabe ist eine redaktionelle Kurzfassung der Katalogbeschreibung, ke
 ## Figuren und Begriffe
 
 - [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md#jonas): Jonas' sprachbegabter Super-Computer.
+- [Sam](../personen/index.md#sam): Jonas' sprachbegabter Super-Computer.
 - [Judith](../personen/index.md#judith): Auftraggeberin in diesem Fall.
 - [Professor Caligari](../personen/index.md#professor-caligari): in der Besetzung genannte Figur.
 
