@@ -51,7 +51,7 @@ Die DRA-Katalogbeschreibung liefert diesen Ausgangspunkt, aber keine ausführlic
 - [Dr. Zirose](../personen/index.md#dr-zirose): Bestattungsunternehmer.
 - [Tutti Paletti](../personen/index.md#tutti-paletti): Pop-Styler.
 - [Vorzimmer-Robot](../technik/index.md#vorzimmer-robot): Robotische Figur im Umfeld der Handlung.
-- [Donald-Daisy](../technik/index.md#donald-daisy): Figur im Umfeld der Handlung.
+- [Donald-Daisy](../personen/index.md#donald-daisy): Figur im Umfeld der Handlung.
 - [Ro-Butler](../technik/index.md#ro-butler): Robotischer Butler.
 
 Die Figuren- und Begriffsregister werden schrittweise um eigenständige Artikel und Folgenverknüpfungen ergänzt. Wo der Katalog keine genauere Funktion nennt, wird keine zusätzliche Rolle behauptet.
