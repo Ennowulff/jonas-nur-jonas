@@ -9,7 +9,6 @@ Dieses Register erfasst die realen Sprecherinnen und Sprecher der bislang dokume
 | Rüdiger Bahr | Kripo-Inspektor Brock | [7. Schmiergeld](../episoden/07-schmiergeld.md) |
 | Wolfgang Büttner | Oleander Quarz; Piet Pietersen | [2. Safari](../episoden/02-safari.md), [6. Kidnapper](../episoden/06-kidnapper.md) |
 | Paul Bürks | Kracau | [1. Testmarkt](../episoden/01-testmarkt.md) |
-| Ernst? | | |
 | Oswald Döpke | Vizepräsident Cordes | [7. Schmiergeld](../episoden/07-schmiergeld.md) |
 | Dieter Eppler | Bestattungsunternehmer | [1. Testmarkt](../episoden/01-testmarkt.md) |
 | Karin Frey | Nachrichtensprecherin | [7. Schmiergeld](../episoden/07-schmiergeld.md) |
@@ -64,16 +63,6 @@ Dieses Register erfasst die realen Sprecherinnen und Sprecher der bislang dokume
 | Reiner Kositz | Wächter | [6. Kidnapper](../episoden/06-kidnapper.md) |
 | Jürgen Rehmann | Polizist Pauly | [7. Schmiergeld](../episoden/07-schmiergeld.md) |
 | Inge Schulz | Carla Hinkelstein | [7. Schmiergeld](../episoden/07-schmiergeld.md) |
-| Günther? | | |
-| Andrea? | | |
-| Peter? | | |
-| Gisela? | | |
-| Michael? | | |
-| Wolfgang? | | |
-| Rüdiger? | | |
-| Käte? | | |
-| Isolde? | | |
-| Hans? | | |
 
 ## Quellen
 
