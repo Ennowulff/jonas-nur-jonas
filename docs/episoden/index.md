@@ -13,7 +13,7 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 | 03 | [Reservat](03-reservat.md) | 10. bis 12. August 2009 | 15.11.1984 | DRA-Eintrag vorhanden |
 | 04 | [Schlachthaus](04-schlachthaus.md) | 2 bis 3 Wochen ab 20. September 2009 | 22.11.1984 | DRA-Eintrag vorhanden |
 | 05 | [Requiem](05-requiem.md) | 7. bis 10. November 2009 | 10.10.1985 | DRA-Eintrag vorhanden |
-| 06 | [Kidnapper](https://hoerspiele.dra.de/detailansicht/1371735) | Mai 2010 | 17.10.1985 | DRA-Eintrag vorhanden |
+| 06 | [Kidnapper](06-kidnapper.md) | Mai 2010 | 17.10.1985 | DRA-Eintrag vorhanden |
 | 07 | Schmiergeld | 2. Juni 2010 | 24.10.1985 | Sekundärquelle |
 | 08 | Niemandsland | 13. und 14. August 2010 | 31.10.1985 | Sekundärquelle |
 | 09 | Sündenbock | September 2010 | 09.10.1986 | Sekundärquelle |
