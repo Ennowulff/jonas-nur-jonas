@@ -50,7 +50,6 @@ Auftritte laut Besetzung: [Testmarkt](../episoden/01-testmarkt.md), [Safari](../
 | <a id="tutti-paletti"></a>Tutti Paletti | Pop-Styler laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
 | <a id="fredo"></a>Fredo | Rollenname laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
 | <a id="donald-daisy"></a>Donald-Daisy | Rollenname laut DRA-Besetzung; Funktion im Katalog nicht näher erläutert. | [Requiem](../episoden/05-requiem.md) |
-| <a id="donald-daisy"></a>Donald-Daisy | Rollenname laut DRA-Besetzung. | [Requiem](../episoden/05-requiem.md) |
 | <a id="demeter"></a>Demeter | Ökologin, der Jonas begegnet. | [Kidnapper](../episoden/06-kidnapper.md) |
 | <a id="piet-pietersen"></a>Piet Pietersen | Rollenname laut DRA-Besetzung. | [Kidnapper](../episoden/06-kidnapper.md) |
 | <a id="frau-dr-simon"></a>Frau Dr. Simon | Rollenname laut DRA-Besetzung. | [Kidnapper](../episoden/06-kidnapper.md) |
