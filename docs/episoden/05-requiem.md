@@ -43,16 +43,16 @@ Die DRA-Katalogbeschreibung liefert diesen Ausgangspunkt, aber keine ausführlic
 
 ## Figuren und Begriffe
 
-- [Jonas](../personen/index.md): Privatdetektiv und Hauptfigur der Serie.
-- [Sam](../personen/index.md): Jonas' Supercomputer.
-- Judith: wiederkehrende Figur, in dieser Folge ebenfalls besetzt.
-- Randy Orgas: Rockmusiker, dessen Tod den Fall auslöst.
-- Lexis Scarlet: Managerin von Randy Orgas.
-- Dr. Zirose: Bestattungsunternehmer.
-- Tutti Paletti: Pop-Styler.
-- Vorzimmer-Robot: Robotische Figur im Umfeld der Handlung.
-- Donald-Daisy: Figur im Umfeld der Handlung.
-- Ro-Butler: Robotischer Butler.
+- [Jonas](../personen/index.md#jonas): Privatdetektiv und Hauptfigur der Serie.
+- [Sam](../personen/index.md#jonas): Jonas' Supercomputer.
+- [Judith](../personen/index.md#judith): wiederkehrende Figur, in dieser Folge ebenfalls besetzt.
+- [Randy Orgas](../personen/index.md#randy-orgas): Rockmusiker, dessen Tod den Fall auslöst.
+- [Lexis Scarlet](../personen/index.md#lexis-scarlet): Managerin von Randy Orgas.
+- [Dr. Zirose](../personen/index.md#dr-zirose): Bestattungsunternehmer.
+- [Tutti Paletti](../personen/index.md#tutti-paletti): Pop-Styler.
+- [Vorzimmer-Robot](../technik/index.md#vorzimmer-robot): Robotische Figur im Umfeld der Handlung.
+- [Donald-Daisy](../technik/index.md#donald-daisy): Figur im Umfeld der Handlung.
+- [Ro-Butler](../technik/index.md#ro-butler): Robotischer Butler.
 
 Die Figuren- und Begriffsregister werden schrittweise um eigenständige Artikel und Folgenverknüpfungen ergänzt. Wo der Katalog keine genauere Funktion nennt, wird keine zusätzliche Rolle behauptet.
 
