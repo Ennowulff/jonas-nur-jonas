@@ -8,7 +8,7 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 
 | Nr. | Titel | Handlungszeit | Erstsendung | Status |
 |---:|---|---|---|---|
-| 01 | [Testmarkt](https://hoerspiele.dra.de/detailansicht/1363463) | 14. bis 16. März 2009 | 11.10.1984 | DRA-Eintrag vorhanden |
+| 01 | [Testmarkt](01-testmarkt.md) | 14. bis 16. März 2009 | 11.10.1984 | DRA-Eintrag vorhanden |
 | 02 | [Safari](https://hoerspiele.dra.de/detailansicht/1363465) | 5. Juni 2009 | 18.10.1984 | DRA-Eintrag vorhanden |
 | 03 | Reservat | 10. bis 12. August 2009 | 15.11.1984 | Sekundärquelle |
 | 04 | Schlachthaus | 2 bis 3 Wochen ab 20. September 2009 | 22.11.1984 | Sekundärquelle |
