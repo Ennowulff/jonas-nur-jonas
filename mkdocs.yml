@@ -1,0 +1,54 @@
+site_name: Jonas – Der letzte Detektiv
+site_description: Ein vernetztes, quellenbasiertes Kompendium zur Hörspielserie von Michael Koser
+site_url: https://ennowulff.github.io/jonas-nur-jonas/
+repo_url: https://github.com/Ennowulff/jonas-nur-jonas
+repo_name: Ennowulff/jonas-nur-jonas
+
+theme:
+  name: material
+  language: de
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Dunkles Design
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Helles Design
+
+plugins:
+  - search:
+      lang: de
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Start: index.md
+  - Episoden:
+      - episoden/index.md
+  - Personen:
+      - personen/index.md
+  - Sprecher:
+      - sprecher/index.md
+  - Orte:
+      - orte/index.md
+  - Technik & Begriffe:
+      - technik/index.md
+  - Projekt:
+      - projekt/arbeitsweise.md
