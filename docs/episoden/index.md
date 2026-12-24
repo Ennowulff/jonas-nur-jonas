@@ -15,7 +15,7 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 | 05 | [Requiem](05-requiem.md) | 7. bis 10. November 2009 | 10.10.1985 | DRA-Eintrag vorhanden |
 | 06 | [Kidnapper](06-kidnapper.md) | Mai 2010 | 17.10.1985 | DRA-Eintrag vorhanden |
 | 07 | [Schmiergeld](07-schmiergeld.md) | 2. Juni 2010 | 24.10.1985 | DRA-Eintrag vorhanden |
-| 08 | Niemandsland | 13. und 14. August 2010 | 31.10.1985 | Sekundärquelle |
+| 08 | [Niemandsland](08-niemandsland.md) | 13. und 14. August 2010* | 31.10.1985 | DRA-Eintrag vorhanden |
 | 09 | Sündenbock | September 2010 | 09.10.1986 | Sekundärquelle |
 | 10 | Todestour | November 2010 | 16.10.1986 | Sekundärquelle |
 | 11 | Spielwiese | 15. Februar 2011 | 23.10.1986 | Sekundärquelle |
@@ -62,7 +62,7 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 - [Folgenindex und Serienüberblick](https://de.wikipedia.org/wiki/Der_letzte_Detektiv#Folgenindex)
 - [Offizielle Projektseite zu Jonas](https://www.profvandusen.com/)
 
-Die Statusangabe „Sekundärquelle“ bedeutet ausdrücklich nicht, dass die Daten falsch sind. Sie kennzeichnet, dass der konkrete Eintrag noch nicht einzeln mit einem Primärquellendatensatz abgeglichen wurde.
+Die Statusangabe „Sekundärquelle“ bedeutet ausdrücklich nicht, dass die Daten falsch sind. Sie kennzeichnet, dass der konkrete Eintrag noch nicht einzeln mit einem Primärquellendatensatz abgeglichen wurde.\n\n* Die Handlungszeit von Folge 8 ist aus dem bisherigen Index übernommen und noch nicht anhand einer Primärquelle verifiziert. Produktions- und Sendedaten sind dagegen durch den DRA-Eintrag belegt.
 
 ## Nächste Ausbaustufe
 
