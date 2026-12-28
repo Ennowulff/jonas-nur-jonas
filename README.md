@@ -2,6 +2,8 @@
 
 Ein vernetztes, quellenbasiertes Kompendium zur Hörspielserie **Jonas, der letzte Detektiv** von Michael Koser.
 
+🌐 **[Wiki auf GitHub Pages öffnen](https://ennowulff.github.io/jonas-nur-jonas/)**
+
 Die Website wird mit [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) erstellt und über GitHub Pages veröffentlicht.
 
 ## Lokal bauen
