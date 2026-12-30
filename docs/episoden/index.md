@@ -18,7 +18,7 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 | 08 | [Niemandsland](08-niemandsland.md) | 13. und 14. August 2010* | 31.10.1985 | DRA-Eintrag vorhanden |
 | 09 | [Sündenbock](09-suendenbock.md) | Nicht verifiziert (DRA nennt eine frühere Begegnung im Juni 2010) | 09.10.1986 | DRA-Eintrag vorhanden |
 | 10 | [Todestour](10-todestour.md) | November 2010 | 16.10.1986 | DRA-Eintrag vorhanden |
-| 11 | Spielwiese | 15. Februar 2011 | 23.10.1986 | Sekundärquelle |
+| 11 | [Spielwiese](11-spielwiese.md) | 15. Februar 2011 | 23.10.1986 | DRA-Eintrag vorhanden |
 | 12 | Inselklau | Mai 2011 | 30.10.1986 | Sekundärquelle |
 | 13 | [Megastar](https://hoerspiele.dra.de/detailansicht/1371117) | 12. Juli 2011 | 12.01.1989 | DRA-Eintrag vorhanden |
 | 14 | Supernova | 12. September 2011 | 02.02.1989 | Sekundärquelle |
@@ -62,7 +62,9 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 - [Folgenindex und Serienüberblick](https://de.wikipedia.org/wiki/Der_letzte_Detektiv#Folgenindex)
 - [Offizielle Projektseite zu Jonas](https://www.profvandusen.com/)
 
-Die Statusangabe „Sekundärquelle“ bedeutet ausdrücklich nicht, dass die Daten falsch sind. Sie kennzeichnet, dass der konkrete Eintrag noch nicht einzeln mit einem Primärquellendatensatz abgeglichen wurde. Bei Folge 9 ist die Erstsendung durch das DRA belegt; die bisher im Index genannte Handlungszeit September 2010 ist dagegen nicht durch den DRA-Eintrag bestätigt. Bei Folge 10 nennt die DRA-Beschreibung ein Attentat in Babylon in den Novembertagen 2010; der Monat der Handlungszeit ist damit katalogseitig gestützt.\n\n* Die Handlungszeit von Folge 8 ist aus dem bisherigen Index übernommen und noch nicht anhand einer Primärquelle verifiziert. Produktions- und Sendedaten sind dagegen durch den DRA-Eintrag belegt.
+Die Statusangabe „Sekundärquelle“ bedeutet ausdrücklich nicht, dass die Daten falsch sind. Sie kennzeichnet, dass der konkrete Eintrag noch nicht einzeln mit einem Primärquellendatensatz abgeglichen wurde. Bei Folge 9 ist die Erstsendung durch das DRA belegt; die bisher im Index genannte Handlungszeit September 2010 ist dagegen nicht durch den DRA-Eintrag bestätigt. Bei Folge 10 nennt die DRA-Beschreibung ein Attentat in Babylon in den Novembertagen 2010; der Monat der Handlungszeit ist damit katalogseitig gestützt.
+
+* Die Handlungszeit von Folge 8 ist aus dem bisherigen Index übernommen und noch nicht anhand einer Primärquelle verifiziert. Produktions- und Sendedaten sind dagegen durch den DRA-Eintrag belegt.
 
 ## Nächste Ausbaustufe
 
