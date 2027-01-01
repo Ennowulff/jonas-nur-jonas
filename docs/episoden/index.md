@@ -19,7 +19,7 @@ Die Titel und Daten der Folgen 1 bis 42 sind zunächst anhand des [Folgenindex d
 | 09 | [Sündenbock](09-suendenbock.md) | Nicht verifiziert (DRA nennt eine frühere Begegnung im Juni 2010) | 09.10.1986 | DRA-Eintrag vorhanden |
 | 10 | [Todestour](10-todestour.md) | November 2010 | 16.10.1986 | DRA-Eintrag vorhanden |
 | 11 | [Spielwiese](11-spielwiese.md) | 15. Februar 2011 | 23.10.1986 | DRA-Eintrag vorhanden |
-| 12 | Inselklau | Mai 2011 | 30.10.1986 | Sekundärquelle |
+| 12 | [Inselklau](12-inselklau.md) | Mai 2011 | 30.10.1986 | DRA-Eintrag vorhanden |
 | 13 | [Megastar](https://hoerspiele.dra.de/detailansicht/1371117) | 12. Juli 2011 | 12.01.1989 | DRA-Eintrag vorhanden |
 | 14 | Supernova | 12. September 2011 | 02.02.1989 | Sekundärquelle |
 | 15 | [Schneewittchen](https://hoerspiele.dra.de/detailansicht/1371120) | Herbst 2011 | 02.03.1989 | DRA-Eintrag vorhanden |
